@@ -2,6 +2,9 @@
 Games have a thousand moving components, and we need to design each and every one of them.
 <details>
   <summary>Backgrounds</summary>
+  <ul>
+    <li> Desert
+  </ul>
 - Desert
   - Bagel Village
   - Baguette village 
