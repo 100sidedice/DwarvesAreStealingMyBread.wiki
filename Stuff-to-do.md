@@ -1,7 +1,7 @@
 # Stuff to do
 Games have a thousand moving components, and we need to design each and every one of them.
-The Todo list will "magically" erase completed tasks.
 
+The Todo list will "magically" erase completed tasks. And add new ones as needed.
 <details>
     <summary>Backgrounds</summary>
     <ul>
@@ -27,6 +27,7 @@ The Todo list will "magically" erase completed tasks.
     <ul>
         <details>
             <summary>Deepslate</summary>
+            <ul>
             <details>
                 <summary>Default</summary>
                 <ul>
@@ -65,9 +66,11 @@ The Todo list will "magically" erase completed tasks.
                     <li> Window
                 </ul>
             </details>
+            </ul>
         </details>
         <details>
             <summary>Mud</summary>
+            <ul>
             <details>
                 <summary>Default</summary>
                 <ul>
@@ -106,7 +109,12 @@ The Todo list will "magically" erase completed tasks.
                     <li> Window
                 </ul>
             </details>
+            </ul>
+        </details>
+        <details>
+            <summary>Polished ore blocks</summary>
+            <ul>
+            </ul>
         </details>
     </ul>
 </details>
-
