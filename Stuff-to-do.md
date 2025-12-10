@@ -3,6 +3,9 @@ Games have a thousand moving components, and we need to design each and every on
 <details>
   <summary>Backgrounds</summary>
   <ul>
+    <details>
+      <summary>Desert</summary>
+    </details>
     <li>Desert</li>
     <ul>
       <li> Bagel Village
