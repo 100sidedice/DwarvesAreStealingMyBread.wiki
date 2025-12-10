@@ -1,4 +1,4 @@
-## The game
+## Pages
 - [THE LOREEE](The%20Lore)
 - [Art](Art)
 - Stuff to do
