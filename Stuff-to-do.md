@@ -1,4 +1,6 @@
 # Stuff to do
+Games have a thousand moving components, and we need to design each and every one of them.
+
 ### Backgrounds
 - Desert
   - Bagel Village
