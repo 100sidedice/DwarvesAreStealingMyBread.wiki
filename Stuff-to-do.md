@@ -5,8 +5,13 @@ Games have a thousand moving components, and we need to design each and every on
   <ul>
     <li>Desert</li>
     <ul>
-      <li> Bagel village
+      <li> Bagel Village
+      <li> Baguette Village
+      <li> Bagel Village (war)
+      <li> Baguette Village (war)
     </ul>
+    <li> Ocean
+    <li> Caves
   </ul>
 - Desert
   - Bagel Village
